@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Roboto, sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+    color: #e5e7eb;
+  }
+  
+  .app-container {
+    background: #020617;
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid #1f2937;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.6rem;
+  }
+  
+  /* Form */
+  
+  #todo-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  #todo-input {
+    flex: 1;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.5rem;
+    border: 1px solid #374151;
+    background: #020617;
+    color: #e5e7eb;
+  }
+  
+  #todo-input:focus {
+    outline: none;
+    border-color: #facc15;
+  }
+  
+  #todo-form button {
+    padding: 0.6rem 1rem;
+    border-radius: 0.5rem;
+    border: none;
+    background: #facc15;
+    color: #111827;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  /* List */
+  
+  #todo-list {
+    list-style: none;
+    max-height: 260px;
+    overflow-y: auto;
+    margin-bottom: 1rem;
+  }
+  
+  .todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #020617;
+    border: 1px solid #1f2937;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.6rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .todo-text {
+    flex: 1;
+    margin-right: 0.5rem;
+  }
+  
+  .todo-text.completed {
+    text-decoration: line-through;
+    color: #6b7280;
+  }
+  
+  .todo-actions {
+    display: flex;
+    gap: 0.4rem;
+  }
+  
+  .todo-actions button {
+    border: none;
+    padding: 0.3rem 0.7rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    font-size: 0.8rem;
+  }
+  
+  .complete-btn {
+    background: #22c55e;
+    color: #022c22;
+  }
+  
+  .delete-btn {
+    background: #ef4444;
+    color: #450a0a;
+  }
+  
+  /* Clear button */
+  
+  .clear-btn {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #4b5563;
+    background: transparent;
+    color: #e5e7eb;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  
+  /* Mobile */
+  
+  @media (max-width: 480px) {
+    .app-container {
+      margin: 1rem;
+    }
+  }
+  
